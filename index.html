@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#292019">
+  <meta name="description" content="Delice — баня на дровах у Києві. Світлини парної, кімнати відпочинку та басейну. Телефонуйте, щоб забронювати.">
+  <title>Delice — баня на дровах у Києві</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" data-i18n-aria="home" aria-label="Delice, на початок">Delice<span class="brand-mark" aria-hidden="true">♨</span></a>
+    <nav aria-label="Основна навігація" data-i18n-aria="nav">
+      <a href="#about" data-i18n="navAbout">Про баню</a>
+      <a href="#gallery" data-i18n="gallery">Галерея</a>
+      <a href="#extras" data-i18n="extras">Додатково</a>
+      <a href="#contacts" data-i18n="contacts">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" role="group" aria-label="Мова" data-i18n-aria="language">
+        <button type="button" data-lang="uk" lang="uk" aria-pressed="true">UA</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="header-call" href="tel:+380672234766">+380 67 223 47 66</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="images/photo-1.jpg" data-i18n-alt="heroAlt" alt="Дерев’яна парна Delice" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="line"></span><span data-i18n="eyebrow">Київ · Баня на дровах</span></p>
+        <h1 id="hero-title">Delice</h1>
+        <p class="hero-sub" data-i18n="heroSub">Тепло дерева. Пара. Відпочинок.</p>
+        <a class="button" href="tel:+380672234766"><span data-i18n="bookCall">Зателефонувати для бронювання</span> <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="scroll-link" href="#about"><span data-i18n="scroll">Гортайте вниз</span> <span aria-hidden="true">↓</span></a>
+    </section>
+    <section class="about section" id="about">
+      <div class="section-label"><span>01</span><strong data-i18n="navAbout">Про баню</strong></div>
+      <div class="about-content">
+        <h2 data-i18n-html="aboutTitle">Час для тепла<br>й відпочинку</h2>
+        <p data-i18n="aboutText">Delice — баня на дровах у Києві. Дерев’яна парна, кімнати відпочинку, рецепція та басейн — усе для затишного відпочинку.</p>
+        <a class="text-link" href="#gallery"><span data-i18n="viewPhotos">Переглянути світлини</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="gallery-section section" id="gallery">
+      <div class="section-label"><span>02</span><strong data-i18n="gallery">Галерея</strong></div>
+      <div class="gallery-heading"><h2 data-i18n="galleryTitle">Зазирніть у Delice</h2><p data-i18n="gallerySub">Світлини простору</p></div>
+      <div class="gallery-grid">
+        <button class="photo-card" data-photo="1" data-title="Парна"><img src="images/photo-1.jpg" alt="Дерев’яні полиці в парній" loading="lazy"><span>Парна <b>↗</b></span></button>
+        <button class="photo-card" data-photo="3" data-title="Кімната відпочинку"><img src="images/photo-3.jpg" alt="Кімната відпочинку з теплим освітленням" loading="lazy"><span>Кімната відпочинку <b>↗</b></span></button>
+        <button class="photo-card" data-photo="5" data-title="Рецепція"><img src="images/photo-5.jpg" alt="Рецепція з місцями для очікування" loading="lazy"><span>Рецепція <b>↗</b></span></button>
+        <button class="photo-card" data-photo="7" data-title="Басейн"><img src="images/photo-7.jpg" alt="Басейн і зона відпочинку" loading="lazy"><span>Басейн <b>↗</b></span></button>
+        <button class="photo-card" data-photo="6" data-title="Піч у парній"><img src="images/photo-6.jpg" alt="Піч і дерев’яні стіни парної" loading="lazy"><span>Піч у парній <b>↗</b></span></button>
+        <button class="photo-card" data-photo="4" data-title="Кімната відпочинку"><img src="images/photo-4.jpg" alt="Кімната відпочинку з дерев’яним оздобленням" loading="lazy"><span>Кімната відпочинку <b>↗</b></span></button>
+        <button class="photo-card" data-photo="2" data-title="Вхід до бані"><img src="images/photo-2.jpg" alt="Вхід до бані" loading="lazy"><span>Вхід до бані <b>↗</b></span></button>
+      </div>
+    </section>
+    <section class="extras-section section" id="extras">
+      <div class="section-label"><span>03</span><strong data-i18n="extras">Додатково</strong></div>
+      <h2 data-i18n="extrasTitle">Для вашого паріння</h2>
+      <div class="extras-grid">
+        <article class="extra-card"><h3 data-i18n="eucalyptus">Евкаліпт на каміння</h3><p class="price">70 <span data-i18n="currency">грн</span></p></article>
+        <article class="extra-card"><h3 data-i18n="hats">Банні шапочки</h3><p class="price">60 <span data-i18n="currency">грн</span></p></article>
+        <article class="extra-card"><h3 data-i18n="slippers">Банні тапочки</h3><p class="price">60 <span data-i18n="currency">грн</span></p></article>
+        <article class="extra-card"><h3 data-i18n="sheet">Простирадло</h3><p class="price">60 <span data-i18n="currency">грн</span></p></article>
+        <article class="extra-card"><h3 data-i18n="brooms">Банні віники</h3><p class="price">250 <span data-i18n="currency">грн</span></p></article>
+      </div>
+    </section>
+    <section class="contact-section section" id="contacts">
+      <div class="section-label"><span>04</span><strong data-i18n="contacts">Контакти</strong></div>
+      <div class="contact-content">
+        <h2 data-i18n="contactTitle">Забронювати відпочинок</h2>
+        <p data-i18n="contactText">Телефонуйте, щоб уточнити вільний час і забронювати місце.</p>
+        <a class="button" href="tel:+380672234766">+380 67 223 47 66 <span aria-hidden="true">↗</span></a>
+        <address data-i18n="address">Київ, проспект Воскресенський, 21В</address>
+        <a class="map-link" href="https://www.google.com/maps/place/Voskresenskyi+Ave,+21+%D0%92,+Kyiv,+Ukraine,+02000/@50.487878,30.5879164,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4d0344b8d9013:0x5be5e67766741d76!8m2!3d50.4878746!4d30.5904913!16s%2Fg%2F11skjklk41?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span data-i18n="openMaps">Відкрити в Google Maps</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#top">Delice</a><span data-i18n="footerText">Баня на дровах · Київ</span><a href="#top" data-i18n="backTop">На початок ↑</a></footer>
+  <dialog id="lightbox" aria-label="Перегляд світлин" data-i18n-aria="photoViewer">
+    <div class="viewer">
+      <button class="close" aria-label="Закрити" data-i18n-aria="close">×</button>
+      <img id="large-photo" alt="">
+      <div class="viewer-controls">
+        <button id="prev" aria-label="Попередня світлина" data-i18n-aria="previous">←</button>
+        <span id="photo-title" aria-live="polite"></span>
+        <button id="next" aria-label="Наступна світлина" data-i18n-aria="next">→</button>
+      </div>
+    </div>
+  </dialog>
+  <script src="translations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
